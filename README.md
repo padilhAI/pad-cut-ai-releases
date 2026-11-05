@@ -23,6 +23,12 @@
 
 ---
 
+## Sobre este repositório
+
+Este é somente o canal público de distribuição técnica do **Pad Cut AI**. O código-fonte do aplicativo permanece em um repositório privado e não está incluído aqui. A pré-release `v0.5.0-tecnico` continua sendo uma versão de teste, não uma versão estável.
+
+Pad Cut AI é o aplicativo desktop independente. Ele é separado do **Pad Cut**, a extensão privada usada dentro do Adobe Premiere Pro; os dois projetos não são cópias nem substitutos automáticos um do outro.
+
 ## Qual arquivo baixar
 
 | Computador | Arquivo | Tamanho |
