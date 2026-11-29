@@ -25,6 +25,12 @@
 
 > **English summary.** Pad Cut AI is a desktop app for macOS (Apple Silicon) and Windows (x64) that turns a long video into ready-to-post vertical clips: transcription, clip selection, reframing on the speaker, captions, cover and post copy. This repository only distributes the installers of a test build for invited testers (pre-release `v0.5.0-tecnico`); the app's source code is private. The source code of the editing engine is public at [padcut-core](https://github.com/padilhaDEVELO/padcut-core), and there is a [case study](https://padilhadevelo.github.io/ppvfx-motion/en/pad-cut-ai/) showing how it works and clips made with it. The rest of this page (install steps, known issues, checksums) is in Portuguese.
 
+<p align="center">
+  <img src="assets/tela-inicial.png" width="860" alt="Tela inicial do Pad Cut AI: à esquerda, o painel Novo vídeo com as abas YouTube, Google Drive e Arquivo e as opções de transcrição e de editor dos cortes; à direita, o título Cole um link e os três passos: baixa e transcreve, lê como um editor, entrega editado.">
+  <br>
+  <sub>Tela inicial do app no macOS, antes de configurar as chaves de IA. · <em>Home screen on macOS, before the AI keys are set up.</em></sub>
+</p>
+
 ## Sobre este repositório
 
 Este é somente o canal público de distribuição técnica do **Pad Cut AI**. O código-fonte do aplicativo permanece em um repositório privado e não está incluído aqui. A pré-release `v0.5.0-tecnico` continua sendo uma versão de teste, não uma versão estável.
