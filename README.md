@@ -12,18 +12,18 @@
     <img alt="Versão de teste" src="https://img.shields.io/badge/versão_de_teste-FF7900?style=flat-square&amp;labelColor=100E0C">
   </p>
   <p>
-    <a href="https://github.com/padilhaDEVELO/pad-cut-ai-releases/releases/download/v0.5.0-tecnico/PadCutAI-0.5.0-macOS-AppleSilicon-tecnico.dmg"><img alt="Baixar para macOS Apple Silicon" src="https://img.shields.io/badge/macOS_Apple_Silicon-BAIXAR-FF7900?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=100E0C"></a>
-    <a href="https://github.com/padilhaDEVELO/pad-cut-ai-releases/releases/download/v0.5.0-tecnico/PadCutAI-0.5.0-Windows-x64-tecnico.exe"><img alt="Baixar para Windows 64 bits" src="https://img.shields.io/badge/Windows_64_bits-BAIXAR-FF7900?style=for-the-badge&amp;logo=windows11&amp;logoColor=white&amp;labelColor=100E0C"></a>
+    <a href="https://github.com/padilhAI/pad-cut-ai-releases/releases/download/v0.5.0-tecnico/PadCutAI-0.5.0-macOS-AppleSilicon-tecnico.dmg"><img alt="Baixar para macOS Apple Silicon" src="https://img.shields.io/badge/macOS_Apple_Silicon-BAIXAR-FF7900?style=for-the-badge&amp;logo=apple&amp;logoColor=white&amp;labelColor=100E0C"></a>
+    <a href="https://github.com/padilhAI/pad-cut-ai-releases/releases/download/v0.5.0-tecnico/PadCutAI-0.5.0-Windows-x64-tecnico.exe"><img alt="Baixar para Windows 64 bits" src="https://img.shields.io/badge/Windows_64_bits-BAIXAR-FF7900?style=for-the-badge&amp;logo=windows11&amp;logoColor=white&amp;labelColor=100E0C"></a>
   </p>
   <p>
-    <a href="https://github.com/padilhaDEVELO/pad-cut-ai-releases/releases/tag/v0.5.0-tecnico"><img alt="Ver todos os arquivos e hashes" src="https://img.shields.io/badge/arquivos_e_SHA--256-VER-9D9D9F?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100E0C"></a>
+    <a href="https://github.com/padilhAI/pad-cut-ai-releases/releases/tag/v0.5.0-tecnico"><img alt="Ver todos os arquivos e hashes" src="https://img.shields.io/badge/arquivos_e_SHA--256-VER-9D9D9F?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100E0C"></a>
   </p>
   <p><sub><strong>Versão de teste para convidados.</strong> Ainda não é a versão final do produto.</sub></p>
 </div>
 
 ---
 
-> **English summary.** Pad Cut AI is a desktop app for macOS (Apple Silicon) and Windows (x64) that turns a long video into ready-to-post vertical clips: transcription, clip selection, reframing on the speaker, captions, cover and post copy. This repository only distributes the installers of a test build for invited testers (pre-release `v0.5.0-tecnico`); the app's source code is private. The source code of the editing engine is public at [padcut-core](https://github.com/padilhaDEVELO/padcut-core), and there is a [case study](https://padilhadevelo.github.io/ppvfx-motion/en/pad-cut-ai/) showing how it works and clips made with it. The rest of this page (install steps, known issues, checksums) is in Portuguese.
+> **English summary.** Pad Cut AI is a desktop app for macOS (Apple Silicon) and Windows (x64) that turns a long video into ready-to-post vertical clips: transcription, clip selection, reframing on the speaker, captions, cover and post copy. This repository only distributes the installers of a test build for invited testers (pre-release `v0.5.0-tecnico`); the app's source code is private. The source code of the editing engine is public at [padcut-core](https://github.com/padilhAI/padcut-core), and there is a [case study](https://padilhai.github.io/ppvfx-motion/en/pad-cut-ai/) showing how it works and clips made with it. The rest of this page (install steps, known issues, checksums) is in Portuguese.
 
 <p align="center">
   <img src="assets/tela-inicial.png" width="860" alt="Tela inicial do Pad Cut AI: à esquerda, o painel Novo vídeo com as abas YouTube, Google Drive e Arquivo e as opções de transcrição e de editor dos cortes; à direita, o título Cole um link e os três passos: baixa e transcreve, lê como um editor, entrega editado.">
@@ -59,7 +59,7 @@ Mac com processador Intel ainda não tem versão.
 2. Se aparecer a tela azul **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em **Executar assim mesmo**.
 3. Siga o instalador. Ele não pede senha de administrador.
 
-O passo a passo completo está no [manual de instalação em PDF](https://github.com/padilhaDEVELO/pad-cut-ai-releases/releases/download/v0.5.0-tecnico/Manual-de-instalacao-Pad-Cut-AI-0.5.0-Windows.pdf). O manual chama o instalador de `Instalar Pad Cut AI 0.5.0.exe`; é o mesmo arquivo `.exe` desta página.
+O passo a passo completo está no [manual de instalação em PDF](https://github.com/padilhAI/pad-cut-ai-releases/releases/download/v0.5.0-tecnico/Manual-de-instalacao-Pad-Cut-AI-0.5.0-Windows.pdf). O manual chama o instalador de `Instalar Pad Cut AI 0.5.0.exe`; é o mesmo arquivo `.exe` desta página.
 
 ## O que você precisa saber antes de testar
 
@@ -72,11 +72,11 @@ O passo a passo completo está no [manual de instalação em PDF](https://github
 
 ## Como conferir o arquivo baixado
 
-Os hashes SHA-256 estão no arquivo `SHA256.txt` da [página da versão](https://github.com/padilhaDEVELO/pad-cut-ai-releases/releases/tag/v0.5.0-tecnico).
+Os hashes SHA-256 estão no arquivo `SHA256.txt` da [página da versão](https://github.com/padilhAI/pad-cut-ai-releases/releases/tag/v0.5.0-tecnico).
 
 - Mac: `shasum -a 256 PadCutAI-0.5.0-macOS-AppleSilicon-tecnico.dmg`
 - Windows (PowerShell): `Get-FileHash PadCutAI-0.5.0-Windows-x64-tecnico.exe`
 
 ## Encontrou um problema?
 
-Abra um aviso em [Issues](https://github.com/padilhaDEVELO/pad-cut-ai-releases/issues) contando o que fez, o que apareceu e qual sistema usa. Não anexe vídeos nem chaves de API.
+Abra um aviso em [Issues](https://github.com/padilhAI/pad-cut-ai-releases/issues) contando o que fez, o que apareceu e qual sistema usa. Não anexe vídeos nem chaves de API.
