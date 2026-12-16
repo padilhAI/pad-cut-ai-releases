@@ -80,3 +80,7 @@ Os hashes SHA-256 estão no arquivo `SHA256.txt` da [página da versão](https:/
 ## Encontrou um problema?
 
 Abra um aviso em [Issues](https://github.com/padilhAI/pad-cut-ai-releases/issues) contando o que fez, o que apareceu e qual sistema usa. Não anexe vídeos nem chaves de API.
+
+## Licença
+
+Copyright (c) 2026 Paulo Padilha. Todos os direitos reservados. Veja o [LICENSE](LICENSE). Os componentes de terceiros dentro dos instaladores mantêm as próprias licenças.
